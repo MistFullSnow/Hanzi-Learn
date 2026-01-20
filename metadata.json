@@ -1,0 +1,5 @@
+{
+  "name": "Hanzi Personal Trainer",
+  "description": "A dark-themed, offline-first PWA for learning Simplified Chinese characters with stroke order animation and spaced repetition.",
+  "requestFramePermissions": []
+}
